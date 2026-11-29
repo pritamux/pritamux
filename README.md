@@ -2,4 +2,4 @@ Founding designer at [Kuru Exchange](https://kuru.io) in Bangalore. I look after
 
 Lately I'm writing agent skills for design engineering, pinned below.
 
-[Portfolio](https://portfolio-two-coral-fgyr1hqj4j.vercel.app) · [X](https://x.com/pritamux)
+[Portfolio](https://pritamux.com) · [X](https://x.com/pritamux)
